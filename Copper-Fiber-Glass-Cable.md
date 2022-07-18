@@ -6,4 +6,5 @@ Copper Fiber glass cables can be divided into 5 classes. Each of these classes h
 
 These Cables are widely acknowledged for their accurate dimensions, high strength, durability, fine finishing and easier installation. We use advanced technology and premium raw materials in the manufacture of these cables, which makes them more sought after and appreciated by customers.
 
-MVIKAS offers a distinctive collection of Copper Fiber glass cable .![](https://www.mvikas.in/copper-size05mm-color-red-black-and-white)
+MVIKAS offers a distinctive collection of Copper Fiber glass cable .
+https://www.mvikas.in/images/thumbs/0008886_copper-fiber-glass-cable-size05mm-color-red-black-and-white.jpeg
